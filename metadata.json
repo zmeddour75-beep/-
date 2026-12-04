@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix الكشافة الإسلامية الجزائرية — بوابة التسجيل والمنخرطين",
+  "description": "منصة رقمية لتسجيل المنخرطين في الكشافة الإسلامية الجزائرية وتصنيف القوائم إلى قائد، جوال، كشاف متقدم، كشاف، وشبل.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

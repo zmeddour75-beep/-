@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 400" role="img" aria-label="شعار الكشافة الإسلامية الجزائرية">
+  <defs>
+    <linearGradient id="shieldRed" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#D41432" />
+      <stop offset="100%" stop-color="#A60D24" />
+    </linearGradient>
+    <linearGradient id="crescentGreen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#007A3D" />
+      <stop offset="100%" stop-color="#005229" />
+    </linearGradient>
+    <linearGradient id="goldTrim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FDE047" />
+      <stop offset="50%" stop-color="#EAB308" />
+      <stop offset="100%" stop-color="#CA8A04" />
+    </linearGradient>
+    <filter id="softShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#000000" flood-opacity="0.18" />
+    </filter>
+  </defs>
+
+  <!-- Outer Shield Frame -->
+  <path
+    d="M 52,32 L 308,32 L 308,186 C 308,274 238,332 180,362 C 122,332 52,274 52,186 Z"
+    fill="url(#goldTrim)"
+    filter="url(#softShadow)"
+  />
+  <path
+    d="M 58,38 L 302,38 L 302,185 C 302,268 235,323 180,352 C 125,323 58,268 58,185 Z"
+    fill="#FFFFFF"
+  />
+  <path
+    d="M 64,44 L 296,44 L 296,184 C 296,263 232,315 180,343 C 128,315 64,263 64,184 Z"
+    fill="url(#shieldRed)"
+  />
+
+  <!-- Top Institutional Title Band -->
+  <rect x="74" y="54" width="212" height="34" rx="6" fill="#005E2E" stroke="#FDE047" stroke-width="1.5" />
+  <text
+    x="180"
+    y="76"
+    fill="#FFFFFF"
+    font-size="15.5"
+    font-weight="700"
+    font-family="Tahoma, Arial, sans-serif"
+    text-anchor="middle"
+    direction="rtl"
+  >
+    الكشافة الإسلامية الجزائرية
+  </text>
+
+  <!-- Five-Petaled White Jasmine Flower (زهرة الفل / الياسمين الخماسية) -->
+  <g transform="translate(180, 152)" filter="url(#softShadow)">
+    <!-- 5 symmetrical petals -->
+    <path
+      d="M 0,-6 C -16,-24 -22,-54 0,-60 C 22,-54 16,-24 0,-6 Z"
+      fill="#FFFFFF"
+      stroke="#005229"
+      stroke-width="2"
+      transform="rotate(0)"
+    />
+    <path
+      d="M 0,-6 C -16,-24 -22,-54 0,-60 C 22,-54 16,-24 0,-6 Z"
+      fill="#FFFFFF"
+      stroke="#005229"
+      stroke-width="2"
+      transform="rotate(72)"
+    />
+    <path
+      d="M 0,-6 C -16,-24 -22,-54 0,-60 C 22,-54 16,-24 0,-6 Z"
+      fill="#FFFFFF"
+      stroke="#005229"
+      stroke-width="2"
+      transform="rotate(144)"
+    />
+    <path
+      d="M 0,-6 C -16,-24 -22,-54 0,-60 C 22,-54 16,-24 0,-6 Z"
+      fill="#FFFFFF"
+      stroke="#005229"
+      stroke-width="2"
+      transform="rotate(216)"
+    />
+    <path
+      d="M 0,-6 C -16,-24 -22,-54 0,-60 C 22,-54 16,-24 0,-6 Z"
+      fill="#FFFFFF"
+      stroke="#005229"
+      stroke-width="2"
+      transform="rotate(288)"
+    />
+    <!-- Subtle inner petal lines -->
+    <circle cx="0" cy="0" r="12" fill="#006633" stroke="#FDE047" stroke-width="2" />
+    <circle cx="0" cy="0" r="5" fill="#FDE047" />
+  </g>
+
+  <!-- Green Crescent (الهلال الأخضر) -->
+  <g transform="translate(180, 212)">
+    <path
+      d="M -74,-18 A 76,76 0 0,0 74,-18 A 66,52 0 0,1 -74,-18 Z"
+      fill="url(#crescentGreen)"
+      stroke="#FFFFFF"
+      stroke-width="2.2"
+    />
+    <!-- Motto inside crescent: كن مستعداً -->
+    <text
+      x="0"
+      y="43"
+      fill="#FDE047"
+      font-size="18"
+      font-weight="700"
+      font-family="Tahoma, Arial, sans-serif"
+      text-anchor="middle"
+      direction="rtl"
+    >
+      كن مستعداً
+    </text>
+  </g>
+
+  <!-- White Bottom Scroll Ribbon: الجزائر -->
+  <g transform="translate(180, 302)" filter="url(#softShadow)">
+    <!-- Ribbon back folds -->
+    <path d="M -96,-14 L -116,-4 L -102,16 L -82,12 Z" fill="#E2E8F0" stroke="#94A3B8" stroke-width="1.2" />
+    <path d="M 96,-14 L 116,-4 L 102,16 L 82,12 Z" fill="#E2E8F0" stroke="#94A3B8" stroke-width="1.2" />
+    <!-- Main ribbon front -->
+    <path
+      d="M -94,-18 Q 0,-6 94,-18 L 90,14 Q 0,26 -90,14 Z"
+      fill="#FFFFFF"
+      stroke="#005229"
+      stroke-width="2"
+    />
+    <text
+      x="0"
+      y="6"
+      fill="#C8102E"
+      font-size="21"
+      font-weight="700"
+      font-family="Tahoma, Arial, sans-serif"
+      text-anchor="middle"
+      direction="rtl"
+    >
+      الجزائر
+    </text>
+  </g>
+</svg>
